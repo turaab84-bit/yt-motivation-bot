@@ -1,0 +1,11 @@
+# Secrets / OAuth
+client_secret.json
+client_secret.json.json
+token.json
+config.json
+.env
+
+# Generated data
+data/
+__pycache__/
+*.pyc

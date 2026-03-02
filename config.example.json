@@ -1,0 +1,19 @@
+{
+  "country": "PK",
+  "timezone": "Asia/Karachi",
+  "drafts_dir": "data/drafts",
+  "db_path": "data/bot.sqlite",
+
+  "piper_exe": "piper",
+  "piper_voice_model": "assets/piper/voices/EN_MALE_ENERGETIC.onnx",
+  "piper_voice_config": "assets/piper/voices/EN_MALE_ENERGETIC.onnx.json",
+
+  "font_path": "assets/fonts/Anton-Regular.ttf",
+
+  "youtube": {
+    "client_secrets_file": "client_secret.json",
+    "token_file": "token.json",
+    "privacy_status": "private",
+    "category_id": "22"
+  }
+}
